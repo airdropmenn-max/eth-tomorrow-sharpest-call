@@ -12,7 +12,7 @@ import os
 
 ENTRY = (
     "Call: ETH $1,400 by tomorrow's close (Dec 6), from ~$1,290 now. "
-    "The $3.76B liquidation flush on Dec 4 - the largest on record - "
+    "The $3.76B liquidation flush on Dec 4 - the largest in a year - "
     "already did the selling, so tomorrow the shorts pay for it: "
     "leverage is wiped, funding has reset, "
     "and the late shorts piling in under $1,300 are tomorrow's fuel. "
